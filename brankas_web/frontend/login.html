@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Login Admin · Smart Shared Storage</title>
+<link rel="icon" href="assets/images/logo.svg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/login.css">
+</head>
+<body>
+<main id="login">
+  <section class="l-art">
+    <img src="assets/images/logo.svg" alt="" class="l-logo">
+    <h1>Smart Shared<br>Storage Access Box</h1>
+    <p>IoT-Based Secure Storage System</p>
+    <img src="assets/images/box.svg" alt="Ilustrasi kotak penyimpanan" class="l-box">
+    <em>"Safe Access, Smart Monitoring"</em>
+  </section>
+  <section class="l-form">
+    <form id="loginForm" novalidate>
+      <img src="assets/images/logo.svg" alt="" class="f-logo">
+      <h2>Login Admin</h2>
+      <p class="sub">Masuk untuk mengakses dashboard</p>
+      <div class="field"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+        <input type="email" id="lEmail" placeholder="Email Address" value="admin@box.id" autocomplete="username"></div>
+      <div class="field"><svg class="i" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
+        <input type="password" id="lPass" placeholder="Password" value="admin123" autocomplete="current-password">
+        <button type="button" class="eye" id="eye" aria-label="Tampilkan kata sandi"><svg viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></button></div>
+      <p class="err" id="lErr" role="alert"></p>
+      <button class="btn primary block" type="submit">Login</button>
+      <small>Akun demo sudah terisi. Login asli diproses oleh backend.</small>
+      <footer>Smart Shared Storage &copy; 2026</footer>
+    </form>
+  </section>
+</main>
+<script src="js/auth.js"></script>
+</body>
+</html>
