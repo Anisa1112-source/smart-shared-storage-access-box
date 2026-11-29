@@ -1,0 +1,1 @@
+# smart-shared-storage-access-box
